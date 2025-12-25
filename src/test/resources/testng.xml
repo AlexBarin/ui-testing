@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="UI Testing" verbose="1">
+    <test name="All">
+        <packages>
+            <package name="com.uitesting.tests.*"/>
+        </packages>
+    </test>
+</suite>
